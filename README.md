@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="icon.svg" width="76" alt="d2e plugin icon">
+  <img src="icon.svg" width="76" alt="dsh-d2e-plugin icon">
 </p>
 
-<h1 align="center">d2e</h1>
+<h1 align="center">dsh-d2e-plugin</h1>
 
 <p align="center"><strong>Let DeepSeek Harness model and assemble in 3D2Everything.</strong></p>
 
@@ -11,14 +11,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jergonn/d2e/actions/workflows/test.yml"><img alt="test" src="https://github.com/jergonn/d2e/actions/workflows/test.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/jergonn/dsh-d2e-plugin/actions/workflows/test.yml"><img alt="test" src="https://github.com/jergonn/dsh-d2e-plugin/actions/workflows/test.yml/badge.svg?branch=main"></a>
   <a href="LICENSE"><img alt="License: MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-orange.svg"></a>
   <img alt="Built for DeepSeek Harness" src="https://img.shields.io/badge/Built%20for-DeepSeek%20Harness-4c6ef5">
   <img alt="Node 22+" src="https://img.shields.io/badge/Node-22%2B-339933">
   <img alt="17 tests passing" src="https://img.shields.io/badge/tests-17%20passing-2ea44f">
 </p>
 
-`d2e` is a Host + Client plugin for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness). It connects a DSH conversation to a running **3D2Everything** desktop app and gives the agent a project-bound 3D modeling toolset.
+`dsh-d2e-plugin` (package `@local/d2e-dsh`) is a Host + Client plugin for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness). It connects a DSH conversation to a running **3D2Everything** desktop app and gives the agent a project-bound 3D modeling toolset. The desktop application lives at [jergonn/d2e](https://github.com/jergonn/d2e).
 
 DSH stays responsible for the conversation, model and credentials. 3D2Everything stays responsible for projects, assembly solving, Sculta geometry and exports. The plugin only bridges the two.
 
@@ -28,7 +28,7 @@ DSH stays responsible for the conversation, model and credentials. 3D2Everything
 
 ## Contents
 
-- [Why d2e](#why-d2e)
+- [Why this plugin](#why-this-plugin)
 - [How it works](#how-it-works)
 - [Install](#install)
 - [Enable and bind a project](#enable-and-bind-a-project)
@@ -38,7 +38,7 @@ DSH stays responsible for the conversation, model and credentials. 3D2Everything
 - [Security model](#security-model)
 - [License](#license)
 
-## Why d2e
+## Why this plugin
 
 - **Opt-in per conversation.** A compact `3D2Everything` chip sits in the DSH composer right after the mode selector. Nothing runs in a conversation until you open that chip, choose a project and bind it.
 - **Project safety first.** Every conversation is bound to one d2e project. All state reads and mutations carry an explicit `projectId`; there is no "fall back to whatever project is open" behavior.
@@ -64,13 +64,13 @@ flowchart LR
 Requirements:
 
 - DeepSeek Harness **0.4.x** (verified with `0.4.0-rc.1`)
-- Windows with **3D2Everything** running
+- Windows with [**3D2Everything**](https://github.com/jergonn/d2e/releases/latest) running
 - Node.js 22+ only for running the plugin tests
 
 Install the bundle in DSH with **Plugins → Add plugin** and select this repository directory, or use DSH's plugin manager with a local checkout:
 
 ```powershell
-git clone https://github.com/jergonn/d2e.git d2e
+git clone https://github.com/jergonn/dsh-d2e-plugin.git dsh-d2e-plugin
 ```
 
 The package registers 16 `d2e_*` tools, one composer control and one presence heartbeat. Installation is live; no DSH restart is required.

@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="icon.svg" width="76" alt="d2e 插件图标">
+  <img src="icon.svg" width="76" alt="dsh-d2e-plugin 图标">
 </p>
 
-<h1 align="center">d2e</h1>
+<h1 align="center">dsh-d2e-plugin</h1>
 
 <p align="center"><strong>让 DeepSeek Harness 在 3D2Everything 里建模与装配。</strong></p>
 
@@ -11,14 +11,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jergonn/d2e/actions/workflows/test.yml"><img alt="test" src="https://github.com/jergonn/d2e/actions/workflows/test.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/jergonn/dsh-d2e-plugin/actions/workflows/test.yml"><img alt="test" src="https://github.com/jergonn/dsh-d2e-plugin/actions/workflows/test.yml/badge.svg?branch=main"></a>
   <a href="LICENSE"><img alt="License: MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-orange.svg"></a>
   <img alt="为 DeepSeek Harness 构建" src="https://img.shields.io/badge/Built%20for-DeepSeek%20Harness-4c6ef5">
   <img alt="Node 22+" src="https://img.shields.io/badge/Node-22%2B-339933">
   <img alt="17 项测试通过" src="https://img.shields.io/badge/tests-17%20passing-2ea44f">
 </p>
 
-`d2e` 是 DeepSeek Harness（DSH）的 Host + Client 插件，用来把一个 DSH 对话连接到正在运行的 **3D2Everything** 桌面应用，让智能体获得绑定到项目的三维建模工具。
+`dsh-d2e-plugin`（包名 `@local/d2e-dsh`）是 DeepSeek Harness（DSH）的 Host + Client 插件，用来把一个 DSH 对话连接到正在运行的 **3D2Everything** 桌面应用，让智能体获得绑定到项目的三维建模工具。桌面应用主工程位于 [jergonn/d2e](https://github.com/jergonn/d2e)。
 
 DSH 继续负责对话、模型和凭据；3D2Everything 继续负责项目、装配求解、Sculta 几何和导出。插件只做两边的桥接。
 
@@ -28,7 +28,7 @@ DSH 继续负责对话、模型和凭据；3D2Everything 继续负责项目、�
 
 ## 目录
 
-- [为什么是 d2e](#为什么是-d2e)
+- [为什么是 dsh-d2e-plugin](#为什么是-dsh-d2e-plugin)
 - [工作原理](#工作原理)
 - [安装](#安装)
 - [启用并绑定项目](#启用并绑定项目)
@@ -38,7 +38,7 @@ DSH 继续负责对话、模型和凭据；3D2Everything 继续负责项目、�
 - [安全模型](#安全模型)
 - [许可证](#许可证)
 
-## 为什么是 d2e
+## 为什么是 dsh-d2e-plugin
 
 - **按对话显式启用。** DSH 输入框里、模式选择后面有一个紧凑的 `3D2Everything` 控件。打开它、选择项目并绑定之前，这个对话里不会执行任何 d2e 操作。
 - **项目隔离优先。** 每个对话只绑定一个 d2e 项目。所有状态读取和修改都携带明确的 `projectId`，不存在“回退到当前打开项目”的行为。
@@ -64,13 +64,13 @@ flowchart LR
 要求：
 
 - DeepSeek Harness **0.4.x**（已在 `0.4.0-rc.1` 验证）
-- Windows，并且 **3D2Everything** 正在运行
+- Windows，并且 [**3D2Everything**](https://github.com/jergonn/d2e/releases/latest) 正在运行
 - Node.js 22+（只用于运行插件测试）
 
 在 DSH 里打开 **插件（Plugins）→ 添加插件**，选择本仓库目录，或者用插件管理器选择本地检出目录：
 
 ```powershell
-git clone https://github.com/jergonn/d2e.git d2e
+git clone https://github.com/jergonn/dsh-d2e-plugin.git dsh-d2e-plugin
 ```
 
 安装后会注册 16 个 `d2e_*` 工具、一个输入框控件和一个在线心跳。安装后实时生效，不需要重启 DSH。
