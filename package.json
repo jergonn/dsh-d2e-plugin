@@ -18,7 +18,9 @@
     "cordis.patch.yml",
     "locale",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "README.zh-CN.md",
+    "docs"
   ],
   "scripts": {
     "test": "node --test test/*.test.mjs"
