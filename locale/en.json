@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "3D2Everything bridge",
+    "description": "Connect a DSH conversation to the 3D2Everything desktop app on this Windows machine. Start the d2e app, then click the compact 3D2Everything control after the mode selector in the composer: enable it for this conversation and choose a project. Tools stay inert until that opt-in and are then bound to the chosen project; subagents inherit the binding. The agent can inspect the project, create parts and assemblies, place and constrain instances, generate Sculta geometry, and export STL or 3MF through the app's authenticated local-only API. A d2e project folder can still be added as a DSH Workspace for grouping, but it does not bind the plugin. No model configuration or API key is needed here."
+  }
+}
