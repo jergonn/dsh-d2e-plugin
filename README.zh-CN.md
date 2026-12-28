@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/jergonn/d2e/actions/workflows/test.yml"><img alt="test" src="https://github.com/jergonn/d2e/actions/workflows/test.yml/badge.svg?branch=main"></a>
+  <a href="LICENSE"><img alt="License: MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-orange.svg"></a>
   <img alt="为 DeepSeek Harness 构建" src="https://img.shields.io/badge/Built%20for-DeepSeek%20Harness-4c6ef5">
   <img alt="Node 22+" src="https://img.shields.io/badge/Node-22%2B-339933">
   <img alt="17 项测试通过" src="https://img.shields.io/badge/tests-17%20passing-2ea44f">
@@ -144,4 +145,6 @@ icon.svg            插件图标
 
 ## 许可证
 
-本仓库目前还没有添加许可证文件。在选择许可证之前，所有权利归作者所有。再分发前请联系仓库所有者。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 jergonn
+
+这是 source-available 许可，不是 OSI 认可的开源许可。它向除 Anthropic, PBC 及其关联方以外的所有人提供 MIT 式授权，并保留针对这些排除方的文本与数据挖掘权利。完整文本见 [LICENSE](LICENSE)。许可文本改编自 [The Shop 的 MITNC-1.0](https://github.com/the-shop/mitnc/blob/v1.1/versions/MITNC-1.0/LICENSE)。

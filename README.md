@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/jergonn/d2e/actions/workflows/test.yml"><img alt="test" src="https://github.com/jergonn/d2e/actions/workflows/test.yml/badge.svg?branch=main"></a>
+  <a href="LICENSE"><img alt="License: MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-orange.svg"></a>
   <img alt="Built for DeepSeek Harness" src="https://img.shields.io/badge/Built%20for-DeepSeek%20Harness-4c6ef5">
   <img alt="Node 22+" src="https://img.shields.io/badge/Node-22%2B-339933">
   <img alt="17 tests passing" src="https://img.shields.io/badge/tests-17%20passing-2ea44f">
@@ -144,4 +145,6 @@ icon.svg            Plugin icon
 
 ## License
 
-No license file has been added to this repository yet. All rights remain with the author until a license is chosen. Contact the repository owner before redistribution.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 jergonn
+
+This is a source-available license, not an OSI-approved open-source license. It grants MIT-style permissions to everyone except Anthropic, PBC and its affiliates, and reserves text-and-data-mining rights against them. See [LICENSE](LICENSE) for the full text. License text adapted from [The Shop's MITNC-1.0](https://github.com/the-shop/mitnc/blob/v1.1/versions/MITNC-1.0/LICENSE).
